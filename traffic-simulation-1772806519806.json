@@ -1,0 +1,19 @@
+{
+  "metrics": {
+    "avgWaitTime": 28.4,
+    "throughput": 142,
+    "efficiency": 87.3,
+    "fuelConsumption": 24.1,
+    "episode": 1247,
+    "convergence": 73,
+    "currentReward": 145.2
+  },
+  "parameters": {
+    "learningRate": 0.01,
+    "epsilon": 0.3,
+    "discountFactor": 0.95,
+    "arrivalRate": 1,
+    "peakIntensity": 2.5
+  },
+  "timestamp": "2026-03-06T14:15:19.804Z"
+}
